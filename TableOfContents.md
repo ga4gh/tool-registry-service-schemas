@@ -58,6 +58,8 @@ v2.0.1:
 
 #### Other branches:
 
+dependabot/npm_and_yarn/form-data-2.5.7: 
+
 dependabot/npm_and_yarn/handlebars-4.7.10: 
 [openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/handlebars-4.7.10/openapi.yaml)
 [ReDoc](preview/dependabot/npm_and_yarn/handlebars-4.7.10/docs/index.html)
@@ -65,6 +67,10 @@ dependabot/npm_and_yarn/handlebars-4.7.10:
 dependabot/npm_and_yarn/pbkdf2-3.1.7: 
 [openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/pbkdf2-3.1.7/openapi.yaml)
 [ReDoc](preview/dependabot/npm_and_yarn/pbkdf2-3.1.7/docs/index.html)
+
+dependabot/npm_and_yarn/qs-6.17.2: 
+[openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/qs-6.17.2/openapi.yaml)
+[ReDoc](preview/dependabot/npm_and_yarn/qs-6.17.2/docs/index.html)
 
 dependabot/npm_and_yarn/ws-7.5.14: 
 [openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/ws-7.5.14/openapi.yaml)
