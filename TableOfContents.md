@@ -64,6 +64,10 @@ dependabot/npm_and_yarn/handlebars-4.7.10:
 [openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/handlebars-4.7.10/openapi.yaml)
 [ReDoc](preview/dependabot/npm_and_yarn/handlebars-4.7.10/docs/index.html)
 
+dependabot/npm_and_yarn/multi-5db8ae2108: 
+[openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/multi-5db8ae2108/openapi.yaml)
+[ReDoc](preview/dependabot/npm_and_yarn/multi-5db8ae2108/docs/index.html)
+
 dependabot/npm_and_yarn/pbkdf2-3.1.7: 
 [openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/pbkdf2-3.1.7/openapi.yaml)
 [ReDoc](preview/dependabot/npm_and_yarn/pbkdf2-3.1.7/docs/index.html)
