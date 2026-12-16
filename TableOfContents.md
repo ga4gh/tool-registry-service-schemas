@@ -58,6 +58,10 @@ v2.0.1:
 
 #### Other branches:
 
+302-update-reference-to-service-info: 
+[openapi swagger-ui](swagger-ui?url=../preview/302-update-reference-to-service-info/openapi.yaml)
+[ReDoc](preview/302-update-reference-to-service-info/docs/index.html)
+
 dependabot/npm_and_yarn/form-data-2.5.7: 
 
 dependabot/npm_and_yarn/handlebars-4.7.10: 
