@@ -4,7 +4,7 @@
   "description": "![ga4gh logo](https://github.com/dockstore/dockstore-ui2/raw/develop/src/assets/images/sponsors/coloured/ga4gh.png)",
   "main": "index.js",
   "dependencies": {
-    "@ga4gh/gh-openapi-docs": "^0.2.1",
+    "@ga4gh/gh-openapi-docs": "^0.2.2-rc3",
     "@redocly/openapi-cli": "^1.0.0-beta.59",
     "redoc-cli": "^0.12.3"
   },
